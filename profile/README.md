@@ -51,7 +51,7 @@
       <p><strong>Business</strong><br />Software Development Services</p>
       <p><strong>Markets</strong><br />Sri Lanka &amp; International</p>
       <p><strong>Website</strong><br /><a href="https://difronic.com">difronic.com</a></p>
-      <p><strong>Email</strong><br /><a href="mailto:difronic.developers@gmail.com">Contact Difronic</a></p>
+      <p><strong>Email</strong><br /><a href="mailto:developers@difronic.com">Contact Difronic</a></p>
     </td>
   </tr>
 </table>
